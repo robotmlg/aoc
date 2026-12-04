@@ -1,0 +1,29 @@
+import unittest
+from main import process
+
+class TestPart1(unittest.TestCase):
+
+    def test_1(self):
+        self.assertEqual(3, process("rgbrgbrgbr"))
+
+    def test_2(self):
+        self.assertEqual(2, process("?rv"))
+
+    def test_3(self):
+        self.assertEqual(5, process("o??v???y"))
+
+    def test_4(self):
+        self.assertEqual(4, process("??bg?v??"))
+
+    def test_5(self):
+        self.assertEqual(1, process("??b?????"))
+
+    def test_6(self):
+        self.assertEqual(1, process("???"))
+
+
+class TestPart2(unittest.TestCase):
+
+    def test_1(self):
+        self.assertEqual(16, process("rro???g?g?????r???????g???yy?v?o???vb?g???y??v?or????r?o????????r??v?r"))
+
